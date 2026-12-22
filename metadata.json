@@ -1,0 +1,6 @@
+{
+  "name": "Free Freeze",
+  "description": "3D perspective melee weapon fighting game featuring Katana, Twin Daggers, War Glaive, Heavy Odachi, and Iron Staff (no guns) with combo chains, special meters, and super finishers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
